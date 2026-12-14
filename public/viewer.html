@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF Viewer | Pramod Margudre</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="viewer-body">
+    <header class="viewer-header">
+      <div class="container viewer-toolbar">
+        <div class="viewer-left">
+          <a href="index.html" class="btn btn-subtle" aria-label="Back to Notes">
+            &larr; Back to Notes
+          </a>
+          <div class="viewer-doc-meta">
+            <h1 class="viewer-doc-title" id="viewerTitle">Loading PDF...</h1>
+            <div class="viewer-doc-sub" id="viewerSub">Pramod Margudre</div>
+          </div>
+        </div>
+        <div class="viewer-actions" id="viewerActions" hidden>
+          <a
+            href="#"
+            id="openTabBtn"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-outline"
+          >
+            Open in Tab
+          </a>
+          <a href="#" id="downloadBtn" class="btn btn-primary" download>
+            Download PDF
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="viewer-mobile-bar" id="mobileBar" hidden>
+      <span>On mobile, tap <strong>Open in Tab</strong> if the preview does not scroll.</span>
+    </div>
+
+    <main class="viewer-stage" id="viewerStage">
+      <iframe
+        id="pdfFrame"
+        class="pdf-frame"
+        title="PDF Document Viewer"
+      ></iframe>
+    </main>
+
+    <script src="js/notes-data.js"></script>
+    <script src="js/viewer.js"></script>
+  </body>
+</html>
+
